@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI SOS Dashboard</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='dashboard.css') }}">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+    <div class="logo">
+
+        <i class="fa-solid fa-shield-heart"></i>
+
+        AI SOS Dashboard
+
+    </div>
+
+    <div class="right-nav">
+
+        <span>
+
+            <i class="fa-solid fa-user"></i>
+
+            Welcome,
+
+            <span id="username">User</span>
+
+        </span>
+
+        <a href="/">
+
+            <button class="logout-btn">
+
+                Logout
+
+            </button>
+
+        </a>
+
+    </div>
+
+</nav>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <h1>
+
+        Welcome Back 👋
+
+    </h1>
+
+    <p>
+
+        Your Safety is Our Priority
+
+    </p>
+
+</section>
+
+<!-- ================= DASHBOARD ================= -->
+
+<section class="dashboard">
+
+<div class="cards">
+
+    <!-- SOS -->
+
+    <a href="/sos" class="card">
+
+        <i class="fa-solid fa-triangle-exclamation"></i>
+
+        <h2>Emergency SOS</h2>
+
+        <p>
+
+            Activate emergency alert instantly.
+
+        </p>
+
+        <button>
+
+            Open
+
+        </button>
+
+    </a>
+
+    <!-- GPS -->
+
+    <a href="/gps" class="card">
+
+        <i class="fa-solid fa-location-dot"></i>
+
+        <h2>Live GPS</h2>
+
+        <p>
+
+            Track your live location.
+
+        </p>
+
+        <button>
+
+            Open
+
+        </button>
+
+    </a>
+
+    <!-- AI -->
+
+    <a href="/accident" class="card">
+
+        <i class="fa-solid fa-brain"></i>
+
+        <h2>AI Prediction</h2>
+
+        <p>
+
+            Predict accident severity.
+
+        </p>
+
+        <button>
+
+            Open
+
+        </button>
+
+    </a>
+
+    <!-- Hospital -->
+
+    <a href="/health" class="card">
+
+        <i class="fa-solid fa-hospital"></i>
+
+        <h2>Nearby Hospitals</h2>
+
+        <p>
+
+            Find nearby hospitals.
+
+        </p>
+
+        <button>
+
+            Open
+
+        </button>
+
+    </a>
+
+    <!-- Profile -->
+
+    <a href="/profile" class="card">
+
+        <i class="fa-solid fa-user"></i>
+
+        <h2>My Profile</h2>
+
+        <p>
+
+            View and update profile.
+
+        </p>
+
+        <button>
+
+            Open
+
+        </button>
+
+    </a>
+
+</div>
+
+</section>
+
+<!-- ================= QUICK INFO ================= -->
+
+<section class="info">
+
+<div class="info-box">
+
+<h3>
+
+24/7 Emergency Support
+
+</h3>
+
+<p>
+
+Always ready to help during emergencies.
+
+</p>
+
+</div>
+
+<div class="info-box">
+
+<h3>
+
+AI Powered Detection
+
+</h3>
+
+<p>
+
+Machine Learning based accident prediction.
+
+</p>
+
+</div>
+
+<div class="info-box">
+
+<h3>
+
+Live GPS Tracking
+
+</h3>
+
+<p>
+
+Share your exact location instantly.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<p>
+
+🚨 AI SOS Alert System
+
+</p>
+
+<p>
+
+Final Year Project | © 2026
+
+</p>
+
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>

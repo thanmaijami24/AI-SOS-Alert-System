@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Live GPS Tracking</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='gps.css') }}">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <h1><i class="fa-solid fa-location-crosshairs"></i> Live GPS Tracking</h1>
+
+    <p>Real-Time Location Monitoring System</p>
+
+</header>
+
+<!-- ================= STATUS CARD ================= -->
+
+<div class="status-card">
+
+    <div class="status-item">
+
+        <h3>GPS Status</h3>
+
+        <span id="gpsStatus" class="online">
+            🟢 Connected
+        </span>
+
+    </div>
+
+    <div class="status-item">
+
+        <h3>Accuracy</h3>
+
+        <span>High</span>
+
+    </div>
+
+    <div class="status-item">
+
+        <h3>Signal</h3>
+
+        <span>Excellent</span>
+
+    </div>
+
+</div>
+
+<!-- ================= MAP CARD ================= -->
+
+<div class="map-card">
+
+    <h2>
+
+        <i class="fa-solid fa-map-location-dot"></i>
+
+        Current Location
+
+    </h2>
+
+    <div id="mapArea">
+
+        <p id="location">
+
+            Click "Get Current Location"
+
+        </p>
+
+    </div>
+
+</div>
+
+<!-- ================= QUICK ACTIONS ================= -->
+
+<div class="action-buttons">
+
+    <button onclick="getLocation()" class="gps-btn">
+
+        <i class="fa-solid fa-location-dot"></i>
+
+        Get Current Location
+
+    </button>
+
+    <button id="mapsBtn" class="map-btn">
+
+        <i class="fa-solid fa-map"></i>
+
+        Open Google Maps
+
+    </button>
+
+    <button id="shareBtn" class="share-btn">
+
+        <i class="fa-solid fa-share-nodes"></i>
+
+        Share Location
+
+    </button>
+
+    <a href="/sos">
+
+        <button class="sos-btn">
+
+            <i class="fa-solid fa-triangle-exclamation"></i>
+
+            Emergency SOS
+
+        </button>
+
+    </a>
+
+</div>
+
+<!-- ================= GPS INFO ================= -->
+
+<div class="info-card">
+
+    <h2>
+
+        GPS Information
+
+    </h2>
+
+    <div class="info-grid">
+
+        <div class="box">
+
+            <h3>Latitude</h3>
+
+            <p id="lat">--</p>
+
+        </div>
+
+        <div class="box">
+
+            <h3>Longitude</h3>
+
+            <p id="lon">--</p>
+
+        </div>
+
+        <div class="box">
+
+            <h3>Last Updated</h3>
+
+            <p id="time">--</p>
+
+        </div>
+
+        <div class="box">
+
+            <h3>Status</h3>
+
+            <p>Active</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>

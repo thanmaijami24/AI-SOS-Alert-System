@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nearby Hospitals</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='health.css') }}">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🏥 Nearby Hospitals</h1>
+
+<p>Find the nearest emergency hospitals instantly</p>
+
+</header>
+
+<div class="container">
+
+<div class="hospital-card">
+
+<img src="{{ url_for('static', filename='images/apollo.jpg') }}">
+
+<h2>Apollo Hospital</h2>
+
+<p>24×7 Emergency & Trauma Care</p>
+
+<div class="buttons">
+
+<a href="https://www.google.com/maps/search/Apollo+Hospital" target="_blank">
+
+<button class="map-btn">
+
+<i class="fa-solid fa-location-dot"></i>
+
+Maps
+
+</button>
+
+</a>
+
+<a href="tel:108">
+
+<button class="call-btn">
+
+<i class="fa-solid fa-phone"></i>
+
+Call
+
+</button>
+
+</a>
+
+</div>
+
+</div>
+
+<div class="hospital-card">
+
+<img src="{{ url_for('static', filename='images/yashoda.jpg') }}">
+
+<h2>Yashoda Hospital</h2>
+
+<p>Emergency Specialists Available</p>
+
+<div class="buttons">
+
+<a href="https://www.google.com/maps/search/Yashoda+Hospital" target="_blank">
+
+<button class="map-btn">Maps</button>
+
+</a>
+
+<a href="tel:108">
+
+<button class="call-btn">Call</button>
+
+</a>
+
+</div>
+
+</div>
+
+<div class="hospital-card">
+
+<img src="{{ url_for('static', filename='images/kims.jpg') }}">
+
+<h2>KIMS Hospital</h2>
+
+<p>Advanced Emergency Services</p>
+
+<div class="buttons">
+
+<a href="https://www.google.com/maps/search/KIMS+Hospital" target="_blank">
+
+<button class="map-btn">Maps</button>
+
+</a>
+
+<a href="tel:108">
+
+<button class="call-btn">Call</button>
+
+</a>
+
+</div>
+
+</div>
+
+<div class="hospital-card">
+
+<img src="{{ url_for('static', filename='images/care.jpg') }}">
+
+<h2>CARE Hospital</h2>
+
+<p>24 Hours Ambulance Facility</p>
+
+<div class="buttons">
+
+<a href="https://www.google.com/maps/search/CARE+Hospital" target="_blank">
+
+<button class="map-btn">Maps</button>
+
+</a>
+
+<a href="tel:108">
+
+<button class="call-btn">Call</button>
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

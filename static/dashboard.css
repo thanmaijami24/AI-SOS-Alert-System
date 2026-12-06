@@ -1,0 +1,248 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#07162e,#0b2c55,#0d47a1);
+    color:white;
+    min-height:100vh;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#00d9ff;
+}
+
+.logo i{
+    color:#ff3b3b;
+    margin-right:8px;
+}
+
+.right-nav{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    font-size:17px;
+}
+
+.logout-btn{
+    background:#ff3b3b;
+    color:white;
+    border:none;
+    padding:10px 22px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.logout-btn:hover{
+    background:#d90429;
+    transform:scale(1.05);
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+    text-align:center;
+    padding:70px 20px 40px;
+}
+
+.hero h1{
+    font-size:48px;
+    color:#00d9ff;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+    color:#ddd;
+}
+
+/* ===========================
+   DASHBOARD CARDS
+=========================== */
+
+.dashboard{
+    padding:50px 8%;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.card{
+    text-decoration:none;
+    color:white;
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:20px;
+    padding:35px;
+    text-align:center;
+    backdrop-filter:blur(10px);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,217,255,.3);
+}
+
+.card i{
+    font-size:55px;
+    color:#00d9ff;
+    margin-bottom:20px;
+}
+
+.card h2{
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#ddd;
+    margin-bottom:25px;
+}
+
+.card button{
+    background:#00d9ff;
+    color:#07162e;
+    border:none;
+    padding:12px 30px;
+    border-radius:30px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.card button:hover{
+    background:#ff3b3b;
+    color:white;
+}
+
+/* ===========================
+   INFO BOXES
+=========================== */
+
+.info{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    padding:40px 8%;
+}
+
+.info-box{
+    background:rgba(255,255,255,0.08);
+    padding:30px;
+    border-radius:18px;
+    text-align:center;
+    transition:.3s;
+}
+
+.info-box:hover{
+    transform:scale(1.04);
+}
+
+.info-box h3{
+    color:#00d9ff;
+    margin-bottom:12px;
+}
+
+.info-box p{
+    color:#ddd;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+    margin-top:50px;
+    background:#020817;
+    text-align:center;
+    padding:25px;
+}
+
+footer p{
+    margin:8px;
+    color:#bbb;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:34px;
+}
+
+.hero p{
+    font-size:17px;
+}
+
+.navbar{
+    flex-direction:column;
+    gap:15px;
+}
+
+.right-nav{
+    flex-direction:column;
+}
+
+}
+
+/* ===========================
+   ANIMATION
+=========================== */
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(30px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+.hero,
+.card,
+.info-box{
+
+animation:fadeIn 1s ease;
+
+}

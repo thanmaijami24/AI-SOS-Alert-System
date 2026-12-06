@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='register.css') }}">
+</head>
+<body class="register-page">
+
+<div class="login-box">
+
+    <h1>🚨 AI SOS Alert System</h1>
+
+    <h2>User Registration</h2>
+
+    <form id="registerForm">
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter Full Name"
+            required>
+
+        <input
+            type="email"
+            id="regEmail"
+            placeholder="Enter Email"
+            required>
+
+        <input
+            type="tel"
+            id="phone"
+            placeholder="Enter Phone Number"
+            required>
+
+        <input
+            type="password"
+            id="regPassword"
+            placeholder="Enter Password"
+            required>
+
+        <input
+            type="password"
+            id="confirmPassword"
+            placeholder="Confirm Password"
+            required>
+
+        <button type="submit">
+            Register
+        </button>
+
+    </form>
+
+    <p>
+        Already have an account?
+        <a href="/login">Login</a>
+    </p>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
